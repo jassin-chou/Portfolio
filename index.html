@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>周佳欣 Jassin Chou | Portfolio Resume</title>
+    <meta
+      name="description"
+      content="個人履歷與作品集，包含 AI、Web、後端系統、資料分析與 ESG 相關專案。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="回到頁首">
+        <span class="brand-mark">NTUT</span>
+        <span>周佳欣-網頁履歷</span>
+      </a>
+      <nav class="nav-links" aria-label="主要導覽">
+        <a href="#skills">技能</a>
+        <a href="#projects">專案</a>
+        <a href="#experience">經歷</a>
+        <a href="#awards">獎項</a>
+      </nav>
+      <a class="header-action" href="https://github.com/jassin-chou" target="_blank" rel="noreferrer">
+        <i data-lucide="github" aria-hidden="true"></i>
+        GitHub
+      </a>
+    </header>
+
+    <main id="top">
+      <section class="hero-section" aria-labelledby="intro-title">
+        <div class="hero-copy">
+          <h1 id="intro-title">周佳欣 Jassin Chou</h1>
+          <p class="role-line">資訊與財金管理碩士生 · AI 應用開發 · Web / Backend</p>
+          <p class="lead">
+            研究領域：資訊系統、金融投資與風險管理、ESG 與 AI 應用。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">
+              <i data-lucide="layout-dashboard" aria-hidden="true"></i>
+              查看專案經歷
+            </a>
+            <a class="button secondary" href="./assets/resume-teco-sustainability-intern.pdf" target="_blank" rel="noreferrer">
+              <i data-lucide="file-text" aria-hidden="true"></i>
+              查看履歷PDF檔案
+            </a>
+          </div>
+        </div>
+
+        <aside class="profile-panel" aria-label="履歷摘要">
+          <div class="profile-current">
+            <span>Current</span>
+            <strong>國立臺北科技大學 碩二</strong>
+            <p>資訊與財金管理系 · 金融投資與風險管理實驗室</p>
+          </div>
+        </aside>
+
+        
+      </section>
+
+      <section id="skills" class="section-block split-section" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2 id="skills-title">技術能力</h2>
+          <p>前端、後端、API 測試與資料庫開發都有實作經驗，能從需求整理一路推到原型與部署。</p>
+        </div>
+        <div class="skill-grid">
+            <article class="skill-card">
+              <i data-lucide="monitor-smartphone" aria-hidden="true"></i>
+              <h3>Web Design</h3>
+              <p>熟悉 HTML、CSS、JavaScript 與 VueJS，能獨立完成網站前端開發與版面實作。</p>
+              <div class="tag-row">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>VueJS</span>
+                <span>Figma</span>
+              </div>
+            </article>
+            <article class="skill-card">
+              <i data-lucide="server-cog" aria-hidden="true"></i>
+              <h3>後端開發</h3>
+              <p>熟悉 PHP、C# MVC、Python 與 ASP.NET，具備後端系統開發與資料庫整合能力。</p>
+              <div class="tag-row">
+                <span>C#</span>
+                <span>Python</span>
+                <span>PHP</span>
+                <span>ASP.NET</span>
+                <span>MySQL</span>
+              </div>
+            </article>
+            <article class="skill-card">
+              <i data-lucide="bug" aria-hidden="true"></i>
+              <h3>API 測試與 Debug</h3>
+              <p>具備 API 測試、網頁除錯與部署問題排查經驗，能有效定位開發過程中的問題。</p>
+              <div class="tag-row">
+                <span>Git</span>
+                <span>Visual Studio</span>
+                <span>API</span>
+                <span>Database</span>
+              </div>
+            </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section-block" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Side Projects</p>
+          <h2 id="projects-title">Side Project 專案經歷</h2>
+          <p>
+            以可操作的網頁、AI 應用與資料分析專案呈現開發能力。EcoChain 與 Not AIone 放在較大的版面，作為履歷頁的代表性專案。
+          </p>
+        </div>
+
+        <div class="featured-projects">
+          <article class="project-card large" data-category="featured ai web">
+            <a class="project-media" href="https://ecochain-acggdzh8dgdba7h5.eastasia-01.azurewebsites.net/" target="_blank" rel="noreferrer">
+              <img src="./assets/projects/ecochain.png" alt="EcoChain 生態網路模擬介面截圖" />
+            </a>
+            <div class="project-body">
+              <div class="project-kicker">GNN · ESG · Simulation</div>
+              <h3>EcoChain</h3>
+              <p>
+                以圖神經網路模擬真實食物網，透過物種共存關係分析生態健康度，並提供生物配置與生態恢復建議。前端以遊戲化方式呈現草地、生態關係圖、商店與成就系統。
+              </p>
+              <div class="tag-row" aria-label="EcoChain 技術標籤">
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>PyTorch GNN</span>
+                <span>Firebase</span>
+                <span>HTML/CSS/JS</span>
+              </div>
+              <div class="project-links">
+                <a class="button primary" href="https://ecochain-acggdzh8dgdba7h5.eastasia-01.azurewebsites.net/" target="_blank" rel="noreferrer">
+                  <i data-lucide="external-link" aria-hidden="true"></i>
+                  Live Demo
+                </a>
+                <a class="button secondary" href="https://github.com/jassin-chou/EcoChain" target="_blank" rel="noreferrer">
+                  <i data-lucide="github" aria-hidden="true"></i>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card large" data-category="featured ai web">
+            <a class="project-media" href="https://jassin-chou.github.io/Not-AIone/" target="_blank" rel="noreferrer">
+              <img src="./assets/projects/not-aione.png" alt="Not AIone 手機介面截圖" />
+            </a>
+            <div class="project-body">
+              <div class="project-kicker">Mental Health · POC · Campus Support</div>
+              <h3>Not AIone</h3>
+              <p>
+                學生心理健康支援平台 POC，聚焦正式諮商前的低門檻支持：情緒打卡、日記紀錄、AI 陪伴、壓力趨勢、同儕與校園支援路由，以及 SOS 指引。
+              </p>
+              <div class="tag-row" aria-label="Not AIone 技術標籤">
+                <span>Node.js</span>
+                <span>Firestore</span>
+                <span>Prototype UI</span>
+                <span>API</span>
+                <span>GitHub Pages</span>
+              </div>
+              <div class="project-links">
+                <a class="button primary" href="https://jassin-chou.github.io/Not-AIone/" target="_blank" rel="noreferrer">
+                  <i data-lucide="external-link" aria-hidden="true"></i>
+                  Live Demo
+                </a>
+                <a class="button secondary" href="https://github.com/jassin-chou/Not-AIone" target="_blank" rel="noreferrer">
+                  <i data-lucide="github" aria-hidden="true"></i>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="project-toolbar" aria-label="作品分類">
+          <button class="filter-chip active" type="button" data-filter="all">全部</button>
+          <button class="filter-chip" type="button" data-filter="ai">AI / Data</button>
+          <button class="filter-chip" type="button" data-filter="web">Web</button>
+          <button class="filter-chip" type="button" data-filter="local">本機 Demo</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card compact" data-category="ai">
+            <div class="project-thumb">
+              <img src="./assets/projects/sdg3-feature-importance.png" alt="SDG3 幸福指標特徵重要度圖" />
+            </div>
+            <div class="project-body">
+              <div class="project-kicker">Regression · SDG3 · Python</div>
+              <h3>SDG3 Happiness Regression</h3>
+              <p>使用 World Happiness Report 2015-2019 資料，以 Random Forest 分析幸福分數影響因子。</p>
+              <div class="tag-row">
+                <span>Python</span>
+                <span>scikit-learn</span>
+                <span>Data Visualization</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card compact" data-category="web">
+            <div class="project-thumb thumb-placeholder water">
+              <i data-lucide="droplets" aria-hidden="true"></i>
+              <span>Water Bloom</span>
+            </div>
+            <div class="project-body">
+              <div class="project-kicker">Hydration · Gamified POC</div>
+              <h3>Water Bloom</h3>
+              <p>喝水提醒 POC，透過每次飲水灌溉花朵、累積紀錄與解鎖植物收藏，提高日常習慣維持感。</p>
+              <div class="project-links">
+                <a class="text-link" href="https://github.com/jassin-chou/Water-Bloom" target="_blank" rel="noreferrer">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card compact" data-category="local ai">
+            <div class="project-thumb">
+              <img src="./assets/projects/gesture-rps.png" alt="手勢辨識剪刀石頭布遊戲首頁圖" />
+            </div>
+            <div class="project-body">
+              <div class="project-kicker">Python · OpenCV · Pygame</div>
+              <h3>手勢辨識剪刀石頭布</h3>
+              <p>使用攝影機辨識玩家手勢，結合 Pygame 遊戲畫面與音效，打造連勝挑戰小遊戲。</p>
+              <div class="tag-row">
+                <span>OpenCV</span>
+                <span>MediaPipe</span>
+                <span>CVZone</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card compact" data-category="local">
+            <div class="project-thumb thumb-placeholder draw">
+              <i data-lucide="paintbrush" aria-hidden="true"></i>
+              <span>Drawing GUI</span>
+            </div>
+            <div class="project-body">
+              <div class="project-kicker">C# · GUI</div>
+              <h3>簡易繪圖 GUI</h3>
+              <p>以 C# 製作桌面繪圖介面，練習工具列、畫布互動與使用者操作流程設計。</p>
+            </div>
+          </article>
+
+          <article class="project-card compact" data-category="local web">
+            <div class="project-thumb thumb-placeholder verify">
+              <i data-lucide="shield-check" aria-hidden="true"></i>
+              <span>Phone Verify</span>
+            </div>
+            <div class="project-body">
+              <div class="project-kicker">Verification Flow</div>
+              <h3>電話驗證</h3>
+              <p>實作電話驗證流程與輸入狀態處理，練習表單驗證、錯誤提示與流程導向介面。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section-block" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2 id="experience-title">實務經驗與競賽</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item highlight">
+            <time>2023.09 - 2024.05</time>
+            <div>
+              <h3>QAmpus 校園 AI 問答系統</h3>
+              <p>
+                與輔大資訊中心產學合作開發，前端使用 Quasar 串接 .NET Core API，AI 問答採 RAG 架構並串接 Azure Blob、AI Search 等服務擴充 LLM 知識庫。負責後端開發、前端部署，並擔任敏捷式開發 Product Owner。
+              </p>
+              <div class="tag-row">
+                <span>RAG</span>
+                <span>Azure</span>
+                <span>.NET Core</span>
+                <span>Quasar</span>
+                <span>Product Owner</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <time>2023</time>
+            <div>
+              <h3>叡揚資訊 AI Chatbot Hackathon</h3>
+              <p>
+                於「Chatbot 對話服務平台 iota C.ai」開發校園問答 Chatbot，並將比賽經驗回饋到 QAmpus 的知識庫與問答管理流程設計。
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <time>2024.08 - 2024.10</time>
+            <div>
+              <h3>全國大專校院智慧創新暨跨域整合創作競賽</h3>
+              <p>以 QAmpus 系統為基礎，將校園問答主題延伸為校園 SDGs 應用並進入決賽。</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <time>2026</time>
+            <div>
+              <h3>未來進行市創新創意競賽</h3>
+              <p>入圍決賽並獲得優勝獎。</p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <time>2022.03 - 2024.06</time>
+            <div>
+              <h3>輔大偏鄉教育線上伴讀計畫</h3>
+              <p>
+                擔任高中與國中數學學伴兩年半，累計獲得五次當學期優良獎與 2024 年度傑出獎。
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <time>2023 - 2025</time>
+            <div>
+              <h3>工作、志工與行政經驗</h3>
+              <p>
+                COSCUP 2023 志工、參與兩次「元大、輔大夢想起飛」人才培育營隊籌備、輔大偏鄉教育關懷中心計畫臨時助理、系上機測監考員，以及凱羿科技有限公司行政業務助理。
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="awards" class="section-block split-section" aria-labelledby="awards-title">
+        <div class="section-heading">
+          <p class="eyebrow">Awards & Certifications</p>
+          <h2 id="awards-title">證照與獲獎</h2>
+        </div>
+        <div class="award-grid">
+          <article class="award-card">
+            <i data-lucide="badge-check" aria-hidden="true"></i>
+            <h3>Gemini Certified Educator</h3>
+            <p>具備 Google Classroom 與 Gemini 輔助備課等工具應用能力。</p>
+          </article>
+          <article class="award-card">
+            <i data-lucide="sparkles" aria-hidden="true"></i>
+            <h3>iPAS 初級 AI 應用規劃師</h3>
+            <p>通過經濟部產業人才能力鑑定，具備 AI 應用規劃基礎能力。</p>
+          </article>
+          <article class="award-card">
+            <i data-lucide="trophy" aria-hidden="true"></i>
+            <h3>書卷獎第二名</h3>
+            <p>110-1、112-2 兩次獲得系上書卷獎第二名。</p>
+          </article>
+          <article class="award-card">
+            <i data-lucide="star" aria-hidden="true"></i>
+            <h3>優良與傑出大學伴</h3>
+            <p>連續五個學期獲優良大學伴，並獲 113 學年度傑出大學伴。</p>
+          </article>
+          <article class="award-card">
+            <i data-lucide="medal" aria-hidden="true"></i>
+            <h3>QAmpus 優秀組別</h3>
+            <p>資訊系統專題「QAmpus 校園 AI 問答系統」獲優秀組別最高獎項。</p>
+          </article>
+          <article class="award-card">
+            <i data-lucide="flag" aria-hidden="true"></i>
+            <h3>Qualcomm Edge AI Hackathon</h3>
+            <p>高通台灣 AI 黑客松進入決賽。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="closing-section" aria-label="履歷結尾">
+        <div>
+          <p class="eyebrow">Next Step</p>
+          <h2>想持續探索資訊、ESG與財金領域，找尋自己更多的可能性。</h2>
+        </div>
+        <a class="button primary" href="https://github.com/jassin-chou" target="_blank" rel="noreferrer">
+          <i data-lucide="github" aria-hidden="true"></i>
+          GitHub Profile
+        </a>
+      </section>
+    </main>
+
+    <script src="./assets/lucide.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
